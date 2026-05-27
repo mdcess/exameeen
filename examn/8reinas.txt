@@ -1,0 +1,105 @@
+1. Desde la perspectiva cognitiva, ¿cómo se define la percepción?
+B) El proceso mediante el cual se reciben, organizan e interpretan estímulos del entorno para construir significado, integrando experiencia previa y
+contexto.
+2. ¿Cuáles son las tres etapas fundamentales del proceso de percepción modelado en Inteligencia Artificial?
+C) Captura, Representación e Interpretación.
+3. En el modelado computacional de la percepción, ¿en qué consiste la etapa de "Representación"?
+C) En la transformación de señales físicas en estructuras internas manejables como vectores, símbolos o embeddings.
+4. ¿Cuál es una diferencia clave entre la percepción humana y la percepción artificial actual?
+D) La percepción humana es contextual y holística, mientras que la artificial destaca en precisión estadística pero carece de sentido común
+biológico y conciencia.
+5. ¿Qué área de la Inteligencia Artificial se ocupa de investigar la manera de comunicar las máquinas con las personas mediante el uso de lenguas
+naturales como el español o el inglés?
+B) Procesamiento de Lenguaje Natural (PLN / NLP).
+6. ¿Cuál de las siguientes opciones describe uno de los mayores retos en el Procesamiento de Lenguaje Natural (NLP)?
+B) Que el lenguaje humano es inherentemente ambiguo y altamente dependiente del contexto.
+7. Durante la evolución del NLP, ¿qué caracterizó a la Fase 2 (1980-2000)?
+C) El uso de métodos estadísticos y algoritmos de aprendizaje automático para analizar grandes volúmenes de texto y reconocer patrones.
+8. ¿Qué tipo de análisis dentro del PLN se encarga del estudio interno de las palabras para extraer lemas, rasgos flexivos y unidades léxicas
+compuestas?
+B) Análisis morfológico o léxico.
+9. ¿Qué nivel de análisis en PLN incorpora el contexto de uso y el tratamiento del lenguaje figurado, como la metáfora y la ironía, para su
+interpretación final?
+D) Análisis pragmático.
+10. ¿En qué consiste el proceso de Tokenización dentro del preprocesamiento de texto?
+C) En segmentar o dividir una cadena de texto en unidades mínimas con significado llamadas tokens.
+11. Si aplicamos la técnica de Stemming (Truncamiento) a las palabras "comiendo", "comió" y "comerá", ¿cuál sería el resultado esperado?
+D) La raíz cruda truncada, por ejemplo, "com-".
+¿Cuál es la diferencia entre Stemming y Lematización (Lemmatization)?
+B) El Stemming corta la palabra hacia su raíz cruda, mientras que la Lematización lleva la palabra a su forma gramatical de diccionario (lema)
+mediante análisis morfológico.
+13. ¿Cuál es el propósito principal de la Visión Computacional desde una perspectiva de ingeniería?
+B) Obtener información de los píxeles de una imagen digitalizada para construir sistemas autónomos capaces de realizar tareas del sistema visual
+humano.
+14. ¿Qué combinación tecnológica hace posible la tarea de "Descripción automática de imágenes" (Image Captioning)?
+C) Visión computacional para extraer características visuales y modelos de lenguaje para producir texto coherente.
+15. El modelo clásico pionero en Image Captioning denominado "Show and Tell" utiliza la siguiente arquitectura estructural:
+A) Una Red Neuronal Convolucional (CNN) para extraer características y una red LSTM para generar texto palabra por palabra.
+16. Dentro de la Visión Computacional clásica, ¿cuál es el primer paso del algoritmo SIFT (Scale-Invariant Feature Transform) en lenguaje natural?
+B) Construcción de una pirámide de imágenes desenfocadas (Gaussianas) y resta de niveles adyacentes para hallar el DoG, identificando
+extremos locales.
+17. Desde la perspectiva ética del desarrollo de software, ¿cuál es una implicación directa de los valores personales de un programador en el
+sistema que construye?
+B) Configuran directamente el software que programan; priorizar valores constructivos como la empatía o el respeto previene el diseño de
+sistemas adictivos o abusivos con los datos.
+18. Con relación a los marcos normativos, ¿cuál es el estado de la versión 5.2 del Código de Ética y Práctica Profesional de la Ingeniería de
+Software (ACM/IEEE-CS)?
+B) Sigue siendo el estándar marco ético vigente y específico para la Ingeniería de Software basado en sus ocho principios fundamentales.
+19. ¿Cuál es el núcleo ético de la actualización del Código General de la ACM realizada en el año 2018?
+C) Afirmar la responsabilidad profesional de todos los profesionales de la computación, determinando que el interés y el bienestar social son la
+prioridad central.
+20. ¿Cómo se define el concepto de "Interpretabilidad" en un modelo de aprendizaje automático?
+A) El grado o facilidad con la que un ser humano puede comprender la causa de una decisión o predecir consistentemente el resultado del modelo
+(establecer causa-efecto).
+21. ¿A qué se refiere el "Principio de Explicabilidad" de un algoritmo?
+B) A que cualquier decisión tomada por el modelo debe ser comprensible y accesible para que las personas involucradas puedan entender el
+fundamento y, si aplica, refutar errores.
+22. De acuerdo con los modelos éticos de aprendizaje automatizado, ¿cuáles son las tres características obligatorias con las que debe contar un
+sistema?
+C) Preciso, explicable y justo.
+23. En el contexto de la IA, ¿cómo se aplica el principio bioético de "Autonomía"?
+B) Logrando un equilibrio donde se promueva la autonomía humana; la de las máquinas debe restringirse y ser reversible para proteger al usuario
+en caso necesario.
+24. ¿Cuál de las siguientes opciones describe un dilema moral típico al que se enfrenta la Inteligencia Artificial Débil (ANI)?
+B) Problemas de desigualdad laboral, sesgos en datos de entrenamiento, proliferación de noticias falsas (deepfakes) y riesgos a la privacidad.
+25. ¿Cuál es uno de los mayores desafíos técnicos al diseñar arquitecturas para la fusión de datos en sistemas multimodales?
+B) La necesidad de alinear e integrar representaciones vectoriales (embeddings) de naturalezas y dimensiones muy distintas (por ejemplo, pixeles
+frente a tokens de texto) en un espacio latente común.
+
+abiertas
+
+3. Menciona las diferencias fundamentales entre el proceso de normalización de texto por "Stemming" y por "Lematización"
+(Lemmatization).
+• El Stemming es un método heurístico de truncamiento burdo que corta las palabras para extraer su raíz morfológica
+cruda y la Lematización realiza un análisis morfológico completo y estructurado para
+llevar la palabra a su forma canónica o de diccionario.
+
+7. ¿Cuál es el propósito primordial de la Visión Computacional desde sus dos vertientes: el enfoque biológico y el enfoque de digital?
+• Desde el punto de vista biológico, busca obtener y estudiar modelos computacionales que repliquen formalmente
+el funcionamiento del sistema visual de los seres humanos y desde la perspectiva digital, su objetivo es construir
+software y sistemas autónomos que emulen dichas capacidades para extraer, procesar e interpretar de manera automática la información
+contenida en los píxeles de una imagen digital.
+
+8. De acuerdo con el marco ético de la ACM actualizado en 2018, ¿cuál es la responsabilidad central de un profesional de las ciencias
+de la computación respecto al bienestar social?
+• Establece que el interés, el bien común y el bienestar social deben ser siempre la prioridad central de cualquier
+desarrollo tecnológico.
+
+11. Explica de qué manera el desarrollo y despliegue de grandes modelos de Inteligencia Artificial puede entrar en conflicto directo
+con el Objetivo de Desarrollo Sostenible (ODS) 13: Acción por el Clima.
+• Los modelos de IA de última generación requieren una cantidad masiva de recursos computacionales para su entrenamiento y optimización en centros de datos. Este consumo eléctrico genera una huella de carbono lo que impacta negativamente en las metas de reducción de emisiones del ODS 13 si no se utilizan fuentes de energía renovables.
+
+12. ¿Cómo puede la Inteligencia Artificial actuar como un motor positivo para el cumplimiento del ODS 3 (Salud y Bienestar) y el ODS
+4 (Educación de Calidad)?
+• Para el ODS 3, la IA permite acelerar el diagnóstico médico mediante visión computacional, personalizar
+tratamientos farmacológicos y predecir brotes epidemiológicos y para el ODS 4, facilita la creación de plataformas de aprendizaje adaptativo que identifican las lagunas de conocimiento de los estudiantes y personalizan los materiales educativos, democratizando el acceso a una formación de calidad adaptada al ritmo de cada alumno.
+
+13. Desde una perspectiva de ingeniería ética, ¿qué dilema presenta el uso de algoritmos de automatización respecto al ODS 8
+(Trabajo Decente y Crecimiento Económico)?
+• El dilema radica en el desplazamiento y la sustitución de la fuerza laboral humana por sistemas automatizados
+inteligentes, lo que puede provocar desempleo tecnológico y aumentar la brecha de desigualdad económica si no se gestiona correctamente.
+
+
+14. Explica el concepto de "fusión temprana" (Early Fusion) y "fusión tardía" (Late Fusion) en el diseño de arquitecturas de IA multimodal, y
+menciona cuál es el principal desafío técnico de la fusión temprana.
+• La fusión temprana combina las diferentes modalidades de datos al inicio del flujo, uniendo sus características crudas o vectores de características iniciales antes de pasarlas por el modelo de aprendizaje principal y la fusión tardía entrena modelos separados para cada modalidad y combina sus predicciones o salidas finales.
